@@ -1,0 +1,28 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Camiseta",
+      "preco": 29.99,
+      "estoque": 100
+    },
+    {
+      "id": "2234",
+      "nome": "teste",
+      "preco": "2",
+      "estoque": 1
+    },
+    {
+      "id": "b6e1",
+      "nome": "",
+      "preco": 0,
+      "estoque": 1
+    },
+    {
+      "id": "5e40",
+      "nome": "teste",
+      "preco": "222",
+      "estoque": "222"
+    }
+  ]
+}

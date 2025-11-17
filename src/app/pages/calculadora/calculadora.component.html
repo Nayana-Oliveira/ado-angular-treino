@@ -1,0 +1,24 @@
+<h1>Calculadora</h1>
+
+<section class="form">
+  <div class="campo">
+    <label>Número 1:</label>
+    <input type="text" [(ngModel)]="numero01">
+  </div>
+
+  <div class="campo">
+    <label>Número 2:</label>
+    <input type="text" [(ngModel)]="numero02">
+  </div>
+
+  <div class="resultado">
+    {{ resp }}
+  </div>
+
+  <div class="botoes">
+    <button (click)="somar()">+</button>
+    <button (click)="subtrair()">-</button>
+    <button (click)="multiplicar()">*</button>
+    <button (click)="dividir()">/</button>
+  </div>
+</section>
