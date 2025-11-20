@@ -4,8 +4,6 @@ h1 {
   margin: 40px 0 25px;
   font-size: 38px;
   font-weight: 700;
-
-  /* Agora cinza escuro */
   background: #333;
   -webkit-background-clip: text;
   color: transparent;
